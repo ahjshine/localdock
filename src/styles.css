@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+/* shadcn-style semantic tokens; theme follows the OS (no in-app switch, per HIG). */
+:root {
+  --background: #ffffff;
+  --surface: #f6f6f7;
+  --foreground: #18181b;
+  --muted: #f4f4f5;
+  --muted-foreground: #63636b; /* 5.9:1 on white */
+  --border: #e4e4e7;
+  --input: #d9d9de;
+  --ring: #2563eb;
+  --accent: #f1f1f3;
+  --primary: #18181b;
+  --primary-foreground: #fafafa;
+  --green: #15803d;
+  --amber: #b45309;
+  --red: #dc2626;
+  --blue: #2563eb;
+  --orange: #c2410c;
+  --switch-on: #16a34a;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1c1c1f;
+    --surface: #161618;
+    --foreground: #f4f4f5;
+    --muted: #27272a;
+    --muted-foreground: #a1a1aa; /* 7:1 on bg */
+    --border: #2e2e33;
+    --input: #3a3a40;
+    --ring: #60a5fa;
+    --accent: #29292d;
+    --primary: #f4f4f5;
+    --primary-foreground: #18181b;
+    --green: #4ade80;
+    --amber: #fbbf24;
+    --red: #f87171;
+    --blue: #60a5fa;
+    --orange: #fb923c;
+    --switch-on: #22c55e;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-accent: var(--accent);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-ok: var(--green);
+  --color-warn: var(--amber);
+  --color-bad: var(--red);
+  --color-info: var(--blue);
+  --color-conflict: var(--orange);
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", "Cascadia Code", Consolas, monospace;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.4;
+  background: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  cursor: default;
+  overflow: hidden;
+}
+input, textarea, select, .selectable { user-select: text; }
+:focus-visible { outline: 2px solid var(--ring); outline-offset: 1px; border-radius: 6px; }
+button { cursor: default; }
+
+/* Thin native-feeling scrollbars */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--muted-foreground) 35%, transparent); border-radius: 10px; border: 3px solid transparent; background-clip: content-box; }
+::-webkit-scrollbar-track { background: transparent; }
+
+@keyframes pulse-dot { 50% { opacity: .35; } }
+.pulse { animation: pulse-dot 1.2s ease-in-out infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.spin { animation: spin .9s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

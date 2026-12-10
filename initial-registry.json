@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "p1a25a740d9c0",
+      "name": "Merchant Api",
+      "dir": "D:\\projects\\appforstore\\merchant-api",
+      "cwd": "",
+      "command": "pnpm",
+      "args": [
+        "run",
+        "dev"
+      ],
+      "port": 4100,
+      "host": "",
+      "envFile": "",
+      "env": {},
+      "runtimePath": "",
+      "healthUrl": "",
+      "autoStart": false,
+      "restartOnCrash": false,
+      "pinned": false,
+      "language": "Node.js",
+      "framework": "Fastify",
+      "notes": []
+    },
+    {
+      "id": "p1a25a740da71",
+      "name": "Platform Api",
+      "dir": "D:\\projects\\appforstore\\platform\\api",
+      "cwd": "",
+      "command": "npm",
+      "args": [
+        "run",
+        "dev"
+      ],
+      "port": 4000,
+      "host": "",
+      "envFile": "",
+      "env": {},
+      "runtimePath": "",
+      "healthUrl": "",
+      "autoStart": false,
+      "restartOnCrash": false,
+      "pinned": false,
+      "language": "Node.js",
+      "framework": "Fastify",
+      "notes": []
+    },
+    {
+      "id": "p1a25a740dc56",
+      "name": "Nextrac Admin Backend",
+      "dir": "D:\\projects\\nextrac-crm\\nextrac-admin-backend",
+      "cwd": "",
+      "command": "npm",
+      "args": [
+        "run",
+        "dev"
+      ],
+      "port": 5010,
+      "host": "",
+      "envFile": "",
+      "env": {},
+      "runtimePath": "",
+      "healthUrl": "",
+      "autoStart": false,
+      "restartOnCrash": false,
+      "pinned": false,
+      "language": "Node.js",
+      "framework": "Express",
+      "notes": [
+        "README mentions port 5000; configuration says 5010."
+      ]
+    },
+    {
+      "id": "p1a25a740dd27",
+      "name": "Nextrac Superadmin Backend",
+      "dir": "D:\\projects\\nextrac-crm\\nextrac-superadmin-backend",
+      "cwd": "",
+      "command": "npm",
+      "args": [
+        "run",
+        "dev"
+      ],
+      "port": 5020,
+      "host": "",
+      "envFile": "",
+      "env": {},
+      "runtimePath": "",
+      "healthUrl": "",
+      "autoStart": false,
+      "restartOnCrash": false,
+      "pinned": false,
+      "language": "Node.js",
+      "framework": "Express",
+      "notes": [
+        "README mentions port 5010; configuration says 5020."
+      ]
+    }
+  ],
+  "settings": {
+    "stopOnExit": true,
+    "scanRoots": [
+      "D:\\projects"
+    ],
+    "startTimeoutSecs": 90,
+    "preferredInterface": ""
+  }
+}
